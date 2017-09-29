@@ -1,10 +1,16 @@
-2017年9月22日星期五
-郭文贵：感恩美国 A thank you to America
+2017年9月22日星期五  
+郭文贵：感恩美国 A thank you to America 
+
 A thank you to America
+
 An asylum seeker from China facing political persecution recalls his grim struggle and his unlikely triumph
+
 By Guo Wengui
+
 Monday, September 18, 2017
+
 http://m.washingtontimes.com/news/2017/sep/18/asylum-seekers-still-thank-america/
+
 Sara 译
 感恩美国
 
