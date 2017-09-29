@@ -26,7 +26,8 @@
 * 参与网站编辑
 
 ## 推荐文档
-* [推荐网址](https://github.com/sky8964/document/raw/master/%E6%8E%A8%E8%8D%90%E7%BD%91%E5%9D%80.xlsx)
+* [推荐网址.xlsx](https://github.com/sky8964/document/raw/master/%E6%8E%A8%E8%8D%90%E7%BD%91%E5%9D%80.xlsx)
+* [Tox点对点安全通信使用说明.docx](https://github.com/sky8964/document/raw/master/Tox%E7%82%B9%E5%AF%B9%E7%82%B9%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.docx)
 
 ## 鼓励翻墙
 
