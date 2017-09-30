@@ -1,10 +1,11 @@
 # 追求民主宪政
-<a id=0></a>
+### <a id=0>目录索引</a>
 * [宣言](#1)
 * [公告](#2)
 * [支持方式](#3)
-* [推荐文档](#4)
-* [鼓励翻墙](#5)
+* [小组](#4)
+* [推荐文档](#5)
+* [鼓励翻墙](#6)
 
 ## <a id=1>:page_facing_up:宣言</a> [:top:](#0)
 &emsp;&emsp;欢迎除反对民主宪政之外的一切力量，组织，个人来关注我们，提供资料，支持我们，帮助我们，一起参与推进民主宪政。
@@ -32,11 +33,14 @@
 * **加入“自由讨论，凝聚力量智慧”栏目里的小组**  
 &emsp;&emsp;需要注册github账号。
 
-## <a id=4>:book:推荐文档</a> [:top:](#0)
+## <a id=4>:two_men_holding_hands:小组</a> [:top:](#0)
+* [【小组】郭文贵等视频、音频听写](https://github.com/sky8964/forum/issues/4)
+
+## <a id=5>:book:推荐文档</a> [:top:](#0)
 * [推荐网址.xlsx](https://github.com/sky8964/document/raw/master/%E6%8E%A8%E8%8D%90%E7%BD%91%E5%9D%80.xlsx)
 * [Tox点对点安全通信使用说明.docx](https://github.com/sky8964/document/raw/master/Tox%E7%82%B9%E5%AF%B9%E7%82%B9%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.docx)
 
-## <a id=5>:rocket:鼓励翻墙</a> [:top:](#0)
+## <a id=6>:rocket:鼓励翻墙</a> [:top:](#0)
 【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
 
 下载视频教程
