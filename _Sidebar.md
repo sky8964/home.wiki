@@ -6,7 +6,7 @@
 
 ## 信息发布栏目  
 [:two_men_holding_hands:推特党筹委会:new:](推特党筹委会)  
-:feelsgood:同胞受难区(筹建)  
+:feelsgood:[同胞受难区](同胞受难区)  
 :bomb:爆料区(筹建)  
 :mega:文宣区(筹建)  
 :muscle:支援区(筹建)  
