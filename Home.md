@@ -31,7 +31,7 @@
 * **提供爆料、文宣资料等等。**  
 &emsp;&emsp;在“投稿、爆料”栏目里，需要注册github账号。
 * **参与网站编辑**  
-&emsp;&emsp;需要注册github账号。_
+&emsp;&emsp;需要注册github账号。
 * **加入“自由讨论，凝聚力量智慧”栏目里的小组**  
 &emsp;&emsp;需要注册github账号。
 
