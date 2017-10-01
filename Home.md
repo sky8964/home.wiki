@@ -1,4 +1,6 @@
 # 追求民主宪政
+**中国大陆网民:cn:无需翻墙可直接访问:computer::iphone:，:loudspeaker:传播真相:movie_camera:，为正义:sun_with_face:发声。**
+
 ### <a id=0>目录索引</a>
 * [:page_facing_up:宣言](#1)
 * [:speaker:公告](#2)
