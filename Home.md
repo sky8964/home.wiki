@@ -2,10 +2,11 @@
 ### <a id=0>目录索引</a>
 * [:page_facing_up:宣言](#1)
 * [:speaker:公告](#2)
-* [:punch:支持方式](#3)
-* [:two_men_holding_hands:小组](#4)
-* [:book:推荐文档](#5)
-* [:rocket:鼓励翻墙](#6)
+* [:golf:招募义工（匿名参与）](#3)
+* [:punch:支持方式](#4)
+* [:two_men_holding_hands:小组](#5)
+* [:book:推荐文档](#6)
+* [:rocket:鼓励翻墙](#7)
 
 ## <a id=1>:page_facing_up:宣言</a> [:top:](#0)
 &emsp;&emsp;欢迎除反对民主宪政之外的一切力量，组织，个人来关注我们，提供资料，支持我们，帮助我们，一起参与推进民主宪政。
@@ -18,7 +19,14 @@
 
 **[:page_facing_up:更多公告](公告)**
 
-## <a id=3>:punch:支持方式</a> [:top:](#0)
+## <a id=3>:golf:招募义工（匿名参与）</a> [:top:](#0)
+* 工作内容
+  * 把Twitter推特、Youtube、其他网站的相关资讯转载到此站点
+
+* 要求
+  * 熟悉一点电脑操作
+
+## <a id=4>:punch:支持方式</a> [:top:](#0)
 * **关注我们**  
 &emsp;&emsp;经常访问本站，阅读里面内容。
 * **宣传此站点**  
@@ -35,14 +43,14 @@
 * **加入“自由讨论，凝聚力量智慧”栏目里的小组**  
 &emsp;&emsp;需要注册github账号。
 
-## <a id=4>:two_men_holding_hands:小组</a> [:top:](#0)
+## <a id=5>:two_men_holding_hands:小组</a> [:top:](#0)
 * [【小组】郭文贵等视频、音频听写](https://github.com/sky8964/forum/issues/4)
 
-## <a id=5>:book:推荐文档</a> [:top:](#0)
+## <a id=6>:book:推荐文档</a> [:top:](#0)
 * [推荐网址.xlsx](https://github.com/sky8964/document/raw/master/%E6%8E%A8%E8%8D%90%E7%BD%91%E5%9D%80.xlsx)
 * [Tox点对点安全通信使用说明.docx](https://github.com/sky8964/document/raw/master/Tox%E7%82%B9%E5%AF%B9%E7%82%B9%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.docx)
 
-## <a id=6>:rocket:鼓励翻墙</a> [:top:](#0)
+## <a id=7>:rocket:鼓励翻墙</a> [:top:](#0)
 【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
 
 下载视频教程
