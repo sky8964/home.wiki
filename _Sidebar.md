@@ -1,4 +1,4 @@
-## [:house:主页](Home)
+## [:house:主页](Home)&emsp;[:speaker:公告](公告)  
 ## 互动栏目  
 [:camera:投稿、爆料](https://github.com/sky8964/input/issues/1 "会公布到主站，此处周期性重建，所有数据清空。")  
 [:speech_balloon:自由讨论  
