@@ -81,6 +81,7 @@
   * iOS 9.3 及以上:
 [US App Store](https://itunes.apple.com/us/app/mudhorse-proxy/id1260125306)
 
+* Tor Browser 的Meek模式 [下载](https://www.torproject.org/download/download-easy.html.en)
 * 蓝灯(维修中)
 
 【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
