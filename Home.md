@@ -57,18 +57,12 @@
 * [Tox点对点安全通信使用说明.docx](https://github.com/sky8964/document/raw/master/Tox%E7%82%B9%E5%AF%B9%E7%82%B9%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.docx)
 
 ## <a id=7>:rocket:鼓励翻墙</a> [:top:](#0)
-* 蓝灯(维修中)
-
-【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
-
-下载视频教程
-[Linux版](https://github.com/sky8964/video0/raw/master/fanqiang/2017lanternVPN%E7%BF%BB%E5%A2%99%E6%9C%80%E6%96%B0%E4%BA%B2%E6%B5%8B%E5%8F%AF%E7%94%A8%E8%93%9D%E7%81%AFvpn%2C%E6%94%AF%E6%8C%81Linux%E3%80%81Android%E3%80%81MacOS%E3%80%81Windows%E5%A4%9A%E5%B9%B3%E5%8F%B0_Linux%E7%89%88.mp4) [Windows版](https://github.com/sky8964/video0/raw/master/fanqiang/2017lanternVPN%E7%BF%BB%E5%A2%99%E6%9C%80%E6%96%B0%E4%BA%B2%E6%B5%8B%E5%8F%AF%E7%94%A8%E8%93%9D%E7%81%AFvpn%2C%E6%94%AF%E6%8C%81Linux%E3%80%81Android%E3%80%81MacOS%E3%80%81Windows%E5%A4%9A%E5%B9%B3%E5%8F%B0_Windows%E7%89%88.mp4)
-
-
 **[蓝灯推荐使用开源的免费翻墙软件。 如果杀毒软件误报，请保证是Github HTTPS链接下载的，可以加入白名单。](https://github.com/getlantern/forum/issues/4775)**
 
-* Firefly 萤火虫
+* 赛风3
+[Windows版本](https://s3.amazonaws.com/hum9-lwg8-qa2w/psiphon3.exe) | [Android版本](https://s3.amazonaws.com/hum9-lwg8-qa2w/PsiphonAndroid.apk) | [iOS版本](https://itunes.apple.com/app/psiphon-browser/id1193362444?ls=1&mt=8)
 
+* Firefly 萤火虫
   * Windows:
 [安装版](https://github.com/yinghuocho/download/blob/master/firefly_windows_386_install.exe?raw=true) | [单文件版](https://github.com/yinghuocho/download/blob/master/firefly_windows_386.exe?raw=true)
 
@@ -87,5 +81,9 @@
   * iOS 9.3 及以上:
 [US App Store](https://itunes.apple.com/us/app/mudhorse-proxy/id1260125306)
 
-* 赛风3
-[Windows版本](https://s3.amazonaws.com/hum9-lwg8-qa2w/psiphon3.exe) | [Android版本](https://s3.amazonaws.com/hum9-lwg8-qa2w/PsiphonAndroid.apk) | [iOS版本](https://itunes.apple.com/app/psiphon-browser/id1193362444?ls=1&mt=8)
+* 蓝灯(维修中)
+
+【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
+
+下载视频教程
+[Linux版](https://github.com/sky8964/video0/raw/master/fanqiang/2017lanternVPN%E7%BF%BB%E5%A2%99%E6%9C%80%E6%96%B0%E4%BA%B2%E6%B5%8B%E5%8F%AF%E7%94%A8%E8%93%9D%E7%81%AFvpn%2C%E6%94%AF%E6%8C%81Linux%E3%80%81Android%E3%80%81MacOS%E3%80%81Windows%E5%A4%9A%E5%B9%B3%E5%8F%B0_Linux%E7%89%88.mp4) [Windows版](https://github.com/sky8964/video0/raw/master/fanqiang/2017lanternVPN%E7%BF%BB%E5%A2%99%E6%9C%80%E6%96%B0%E4%BA%B2%E6%B5%8B%E5%8F%AF%E7%94%A8%E8%93%9D%E7%81%AFvpn%2C%E6%94%AF%E6%8C%81Linux%E3%80%81Android%E3%80%81MacOS%E3%80%81Windows%E5%A4%9A%E5%B9%B3%E5%8F%B0_Windows%E7%89%88.mp4)
