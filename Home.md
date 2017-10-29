@@ -3,7 +3,7 @@
 
 ### <a id=0>目录索引</a>
 * [:page_facing_up:宣言](#1)
-* [:speaker:公告](#2)
+* [:speaker:公告](https://github.com/minzhuxianzheng/public_wiki/wiki/%E5%85%AC%E5%91%8A)
 * [:golf:招募义工（匿名参与）](#3)
 * [:punch:支持方式](#4)
 * [:two_men_holding_hands:小组](#5)
@@ -12,12 +12,6 @@
 
 ## <a id=1>:page_facing_up:宣言</a> [:top:](#0)
 &emsp;&emsp;欢迎除反对民主宪政之外的一切力量，组织，个人来关注我们，提供资料，支持我们，帮助我们，一起参与推进民主宪政。
-
-## <a id=2>:speaker:公告</a> [:top:](#0)
-* 2017-10-27 
-1. 郭文贵视频与音频更新到2017-10-27
-
-**[:page_facing_up:更多公告](公告)**
 
 ## <a id=3>:golf:招募义工（匿名参与）</a> [:top:](#0)
 * 工作内容
