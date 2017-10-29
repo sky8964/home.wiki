@@ -1,8 +1,8 @@
 ## [:house:主页](https://github.com/sky8964/home/wiki)&emsp;[:speaker:公告](https://github.com/minzhuxianzheng/public_wiki/wiki/%E5%85%AC%E5%91%8A)  
 ## 互动栏目  
-[:camera:投稿、爆料](https://github.com/sky8964/input/issues/1 "会公布到主站，此处周期性重建，所有数据清空。")  
+[:camera:投稿、爆料](https://github.com/minzhuxianzheng/forum/issues/1)  
 [:speech_balloon:自由讨论  
-&emsp;凝聚力量智慧](https://github.com/sky8964/forum/issues "讨论议题，汇集众人智慧，结果公布到主站。为删除大量不实言论，此论坛周期性重建，所有数据清空。")
+&emsp;凝聚力量智慧](https://github.com/minzhuxianzheng/forum/issues "讨论议题，汇集众人智慧，结果公布到主站。")
 
 ## 信息发布栏目  
 [:two_men_holding_hands:推特党筹委会 博客转载](https://github.com/minzhuxianzheng/section_ttdcwh_wiki/wiki/%E6%8E%A8%E7%89%B9%E5%85%9A%E7%AD%B9%E5%A7%94%E4%BC%9A)  
