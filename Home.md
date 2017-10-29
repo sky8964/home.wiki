@@ -1,6 +1,5 @@
 ### <a id=0>目录索引</a>
 [:page_facing_up:宣言](#1) |
-[:speaker:公告](https://github.com/minzhuxianzheng/public_wiki/wiki/%E5%85%AC%E5%91%8A) |
 [:golf:邀请你参与（匿名参与）](#3) |
 [:punch:支持方式](#4) |
 [:book:推荐文档](#6) |
