@@ -5,7 +5,7 @@
 &emsp;凝聚力量智慧](https://github.com/sky8964/forum/issues "讨论议题，汇集众人智慧，结果公布到主站。为删除大量不实言论，此论坛周期性重建，所有数据清空。")
 
 ## 信息发布栏目  
-[:two_men_holding_hands:推特党筹委会 博客转载](https://github.com/sky8964/section_ttdcwh_wiki/wiki/%E6%8E%A8%E7%89%B9%E5%85%9A%E7%AD%B9%E5%A7%94%E4%BC%9A)  
+[:two_men_holding_hands:推特党筹委会 博客转载](https://github.com/minzhuxianzheng/section_ttdcwh_wiki/wiki/%E6%8E%A8%E7%89%B9%E5%85%9A%E7%AD%B9%E5%A7%94%E4%BC%9A)  
 [:feelsgood:同胞受难区](https://github.com/sky8964/home/wiki/%E5%90%8C%E8%83%9E%E5%8F%97%E9%9A%BE%E5%8C%BA)  
 [:bomb:爆料区](https://github.com/sky8964/home/wiki/%E7%88%86%E6%96%99%E5%8C%BA)  
 [:mega:文宣区](https://github.com/sky8964/home/wiki/%E6%96%87%E5%AE%A3%E5%8C%BA)  
