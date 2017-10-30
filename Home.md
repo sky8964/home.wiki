@@ -1,9 +1,9 @@
-### <a id=0>目录索引</a>
+### <a id=0>本页目录索引</a>
 [:page_facing_up:宣言](#1) |
 [:golf:邀请你参与（匿名参与）](#3) |
 [:punch:支持方式](#4) |
 [:book:推荐文档](#6) |
-[:rocket:鼓励翻墙](#7)
+[:rocket:鼓励科学上网(翻墙)](#7)
 
 ## <a id=1>:page_facing_up:宣言</a> [:top:](#0) 
 &emsp;&emsp;欢迎除反对民主宪政之外的一切力量，组织，个人来关注我们，提供资料，扩散传播此站点，一起参与建设此站点。传播真相，为正义发声，推进民主宪政。:muscle:关注就是力量！:muscle:传播就是力量！:muscle:参与就是力量！ **中国大陆网民:cn:无需翻墙，可直接访问:computer::iphone:。**
@@ -48,7 +48,9 @@
 * [推荐网址.xlsx](https://github.com/sky8964/document/raw/master/%E6%8E%A8%E8%8D%90%E7%BD%91%E5%9D%80.xlsx)
 * [Tox点对点安全通信使用说明.docx](https://github.com/sky8964/document/raw/master/Tox%E7%82%B9%E5%AF%B9%E7%82%B9%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.docx)
 
-## <a id=7>:rocket:鼓励翻墙</a> [:top:](#0)
+## <a id=7>:rocket:鼓励科学上网(翻墙)</a> [:top:](#0)
+**科学上网:** 可以使用Google、Gmail等Google的服务；可以在youtube观看真实历史，以及你感兴趣的视频；可以使用推特、Facebook、Telegram；
+
 **[蓝灯推荐使用开源的免费翻墙软件。 如果杀毒软件误报，请保证是Github HTTPS链接下载的，可以加入白名单。](https://github.com/getlantern/forum/issues/4775)**
 
 * 赛风3
@@ -73,6 +75,25 @@
   * iOS 9.3 及以上:
 [US App Store](https://itunes.apple.com/us/app/mudhorse-proxy/id1260125306)
 
+* 自由门
+
+官网(需翻墙): http://dongtaiwang.com  
+从github下载: https://github.com/sglfree/freesky
+
+* 无界浏览
+
+官网(需翻墙): http://wujieliulan.com/ 
+github站: https://github.com/wujieliulan  
+
+官方在亚马逊提供下载:
+**Windows:** [压缩版](https://s3.amazonaws.com/xiazai/u.zip) |
+[执行版](https://wujieupdate.s3.amazonaws.com/update/u.exe)
+**Android:** [无界一点通](https://s3.amazonaws.com/xiazai/um.apk)
+
+从github下载:
+**Windows:** [压缩版](https://github.com/wujieliulan/download/u.zip) |
+**Android:** [无界一点通](https://github.com/wujieliulan/download/um.apk)
+
 * 蓝灯
 
 【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
@@ -80,3 +101,9 @@
 下载视频教程
 [Linux版](https://github.com/sky8964/video0/raw/master/fanqiang/2017lanternVPN%E7%BF%BB%E5%A2%99%E6%9C%80%E6%96%B0%E4%BA%B2%E6%B5%8B%E5%8F%AF%E7%94%A8%E8%93%9D%E7%81%AFvpn%2C%E6%94%AF%E6%8C%81Linux%E3%80%81Android%E3%80%81MacOS%E3%80%81Windows%E5%A4%9A%E5%B9%B3%E5%8F%B0_Linux%E7%89%88.mp4) [Windows版](https://github.com/sky8964/video0/raw/master/fanqiang/2017lanternVPN%E7%BF%BB%E5%A2%99%E6%9C%80%E6%96%B0%E4%BA%B2%E6%B5%8B%E5%8F%AF%E7%94%A8%E8%93%9D%E7%81%AFvpn%2C%E6%94%AF%E6%8C%81Linux%E3%80%81Android%E3%80%81MacOS%E3%80%81Windows%E5%A4%9A%E5%B9%B3%E5%8F%B0_Windows%E7%89%88.mp4)
 * Tor Browser 的Meek模式 [下载](https://www.torproject.org/download/download-easy.html.en)
+* 购买国际上的虚拟服务器(VPS)，使用ShadowsocksR(SSR)等搭建代理。
+  * 官网: https://github.com/shadowsocksr-backup/shadowsocksr
+  * G+社群: https://plus.google.com/communities/117390969460066916686/
+### 不建议使用的科学上网(翻墙)软件
+* 自由浏览器: 网传已经被中共控制，它会收集你访问敏感信息，提供给中共。
+* Shadowsocks(SS): 流量已经被中共侦测，请使用ShadowsocksR(SSR)替代。
