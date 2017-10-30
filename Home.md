@@ -94,18 +94,17 @@ github站: https://github.com/wujieliulan
 **Windows:** [压缩版](https://github.com/wujieliulan/download/u.zip) |
 **Android:** [无界一点通](https://github.com/wujieliulan/download/um.apk)
 
+* 洋葱浏览器 Tor Browser 的Meek模式 [下载](https://www.torproject.org/download/download-easy.html.en)
+* 购买国际上的虚拟服务器(VPS)，使用ShadowsocksR(SSR)等搭建代理。
+  * 官网: https://github.com/shadowsocksr-backup/shadowsocksr
+  * G+社群(需翻墙): https://plus.google.com/communities/117390969460066916686/
+  * [一些便宜性价比高的VPS推荐 & ShadowsocksR使用教程](https://doub.io/vps-tj/ "逗比根据地 - 世界那么逗，我想出去看看")(需翻墙)
 * 蓝灯(维修中...)
 
 【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
 
 下载视频教程
 [Linux版](https://github.com/sky8964/video0/raw/master/fanqiang/2017lanternVPN%E7%BF%BB%E5%A2%99%E6%9C%80%E6%96%B0%E4%BA%B2%E6%B5%8B%E5%8F%AF%E7%94%A8%E8%93%9D%E7%81%AFvpn%2C%E6%94%AF%E6%8C%81Linux%E3%80%81Android%E3%80%81MacOS%E3%80%81Windows%E5%A4%9A%E5%B9%B3%E5%8F%B0_Linux%E7%89%88.mp4) [Windows版](https://github.com/sky8964/video0/raw/master/fanqiang/2017lanternVPN%E7%BF%BB%E5%A2%99%E6%9C%80%E6%96%B0%E4%BA%B2%E6%B5%8B%E5%8F%AF%E7%94%A8%E8%93%9D%E7%81%AFvpn%2C%E6%94%AF%E6%8C%81Linux%E3%80%81Android%E3%80%81MacOS%E3%80%81Windows%E5%A4%9A%E5%B9%B3%E5%8F%B0_Windows%E7%89%88.mp4)
-
-* 洋葱浏览器 Tor Browser 的Meek模式 [下载](https://www.torproject.org/download/download-easy.html.en)
-* 购买国际上的虚拟服务器(VPS)，使用ShadowsocksR(SSR)等搭建代理。
-  * 官网: https://github.com/shadowsocksr-backup/shadowsocksr
-  * G+社群(需翻墙): https://plus.google.com/communities/117390969460066916686/
-  * [一些便宜性价比高的VPS推荐 & ShadowsocksR使用教程](https://doub.io/vps-tj/ "逗比根据地 - 世界那么逗，我想出去看看")(需翻墙)
 
 ### 不建议使用的科学上网(翻墙)软件
 * ~~自由浏览:~~ 网传已经被中共控制，它会收集你访问敏感信息，提供给中共。官网: https://github.com/greatfire
