@@ -53,10 +53,10 @@
 
 **[蓝灯推荐使用开源的免费翻墙软件。 如果杀毒软件误报，请保证是Github HTTPS链接下载的，可以加入白名单。](https://github.com/getlantern/forum/issues/4775)**
 
-* 赛风3
+1. 赛风3
 [Windows版本](https://s3.amazonaws.com/hum9-lwg8-qa2w/psiphon3.exe) | [Android版本](https://s3.amazonaws.com/hum9-lwg8-qa2w/PsiphonAndroid.apk) | [iOS版本](https://itunes.apple.com/app/psiphon-browser/id1193362444?ls=1&mt=8)
 
-* Firefly 萤火虫
+1. Firefly 萤火虫
   * Windows:
 [安装版](https://github.com/yinghuocho/download/blob/master/firefly_windows_386_install.exe?raw=true) | [单文件版](https://github.com/yinghuocho/download/blob/master/firefly_windows_386.exe?raw=true)
 
@@ -75,12 +75,12 @@
   * iOS 9.3 及以上:
 [US App Store](https://itunes.apple.com/us/app/mudhorse-proxy/id1260125306)
 
-* 自由门
+1. 自由门
 
 官网(需翻墙): http://dongtaiwang.com  
 从github下载: https://github.com/sglfree/freesky
 
-* 无界浏览
+1. 无界浏览
 
 官网(需翻墙): http://wujieliulan.com/ 
 github站: https://github.com/wujieliulan  
@@ -94,12 +94,12 @@ github站: https://github.com/wujieliulan
 **Windows:** [压缩版](https://github.com/wujieliulan/download/u.zip) |
 **Android:** [无界一点通](https://github.com/wujieliulan/download/um.apk)
 
-* 洋葱浏览器 Tor Browser 的Meek模式 [下载](https://www.torproject.org/download/download-easy.html.en)
-* 购买国际上的虚拟服务器(VPS)，使用ShadowsocksR(SSR)等搭建代理。
+1. 洋葱浏览器 Tor Browser 的Meek模式 [下载](https://www.torproject.org/download/download-easy.html.en)
+1. 购买国际上的虚拟服务器(VPS)，使用ShadowsocksR(SSR)等搭建代理。
   * 官网: https://github.com/shadowsocksr-backup/shadowsocksr
   * G+社群(需翻墙): https://plus.google.com/communities/117390969460066916686/
   * [一些便宜性价比高的VPS推荐 & ShadowsocksR使用教程](https://doub.io/vps-tj/ "逗比根据地 - 世界那么逗，我想出去看看")(需翻墙)
-* 蓝灯(维修中...)
+1. 蓝灯(维修中...)
 
 蓝灯(Lantern)最新版本下载地址：https://github.com/getlantern/lantern/releases/tag/latest
 
