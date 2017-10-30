@@ -107,4 +107,6 @@ github站: https://github.com/wujieliulan
   * G+社群: https://plus.google.com/communities/117390969460066916686/
 ### 不建议使用的科学上网(翻墙)软件
 * 自由浏览器: 网传已经被中共控制，它会收集你访问敏感信息，提供给中共。
-* Shadowsocks(SS): 流量已经被中共侦测，请使用ShadowsocksR(SSR)替代。
+* Shadowsocks(SS): 流量已经被中共侦测，请使用ShadowsocksR(SSR)替代。 [基于随机森林的Shadowsocks流量检测](https://www.aikeji.tk/?p=572)
+
+
