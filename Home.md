@@ -49,7 +49,7 @@
 * [Tox点对点安全通信使用说明.docx](https://github.com/sky8964/document/raw/master/Tox%E7%82%B9%E5%AF%B9%E7%82%B9%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.docx)
 
 ## <a id=7>:rocket:鼓励科学上网(翻墙)</a> [:top:](#0)
-**科学上网:** 可以使用Google、Gmail等Google的服务；可以在youtube观看真实历史，以及你感兴趣的视频；可以使用推特、Facebook、Telegram；
+**科学上网:** 可以使用Google、Gmail等Google的服务；可以在youtube观看真实历史，以及你感兴趣的视频；可以使用推特、Facebook、Telegram、Whatsapp；可以查阅行业国际领先的技术、文献、资料；可以探索、发现、感受外面的自由世界；
 
 **[蓝灯推荐使用开源的免费翻墙软件。 如果杀毒软件误报，请保证是Github HTTPS链接下载的，可以加入白名单。](https://github.com/getlantern/forum/issues/4775)**
 
