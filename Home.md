@@ -94,7 +94,7 @@ github站: https://github.com/wujieliulan
 **Windows:** [压缩版](https://github.com/wujieliulan/download/u.zip) |
 **Android:** [无界一点通](https://github.com/wujieliulan/download/um.apk)
 
-5. **洋葱浏览器 Tor Browser:** Meek模式 [下载](https://www.torproject.org/download/download-easy.html.en)
+5. **洋葱浏览器 Tor Browser:** Meek模式直接翻墙，速度巨慢，只能紧急使用。 [下载](https://www.torproject.org/download/download-easy.html.en)
 6. **VPS:** 购买国际上的虚拟服务器(VPS)，使用ShadowsocksR(SSR)等搭建代理。
   * 官网: https://github.com/shadowsocksr-backup/shadowsocksr
   * G+社群(需翻墙): https://plus.google.com/communities/117390969460066916686/
