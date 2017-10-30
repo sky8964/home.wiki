@@ -94,7 +94,7 @@ github站: https://github.com/wujieliulan
 **Windows:** [压缩版](https://github.com/wujieliulan/download/u.zip) |
 **Android:** [无界一点通](https://github.com/wujieliulan/download/um.apk)
 
-* 蓝灯
+* 蓝灯(维修中...)
 
 【翻墙工具】蓝灯(Lantern)最新版本地址：https://github.com/getlantern/lantern/releases/tag/latest
 
