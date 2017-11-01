@@ -1,7 +1,5 @@
 [:house:主页](https://github.com/sky8964/home/wiki) | [:speaker:公告](https://github.com/minzhuxianzheng/public_wiki/wiki/%E5%85%AC%E5%91%8A)  
 
----
-
 【互动栏目】
 [投稿&爆料](https://github.com/minzhuxianzheng/forum/issues/1) | 
 [自由讨论](https://github.com/minzhuxianzheng/forum/issues "讨论议题，凝聚力量、智慧，结果公布到主站。")
@@ -24,7 +22,8 @@
 [行动区](https://github.com/sky8964/home/wiki/%E8%A1%8C%E5%8A%A8%E5%8C%BA) | 
 [暗黑医疗](https://github.com/sky8964/section_nhyl/wiki/%E6%9A%97%E9%BB%91%E5%8C%BB%E7%96%97 "揭露曝光大陆谋财害命欺诈医疗各种罪恶案例")  
 
-【资料】
-[文档区](https://github.com/sky8964/home/wiki/%E6%96%87%E6%A1%A3%E5%8C%BA)  
+【文档资料】
+[搬运工指南](https://github.com/minzhuxianzheng/document_wiki/wiki/%E6%90%AC%E8%BF%90%E5%B7%A5%E6%8C%87%E5%8D%97) |
+[更多](https://github.com/sky8964/home/wiki/%E6%96%87%E6%A1%A3%E5%8C%BA)  
 
 
