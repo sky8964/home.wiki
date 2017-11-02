@@ -23,7 +23,7 @@
 [暗黑医疗](https://github.com/sky8964/section_nhyl/wiki/%E6%9A%97%E9%BB%91%E5%8C%BB%E7%96%97 "揭露曝光大陆谋财害命欺诈医疗各种罪恶案例")  
 
 【文档资料】
-[搬运工指南](https://github.com/minzhuxianzheng/document_wiki/wiki/%E6%90%AC%E8%BF%90%E5%B7%A5%E6%8C%87%E5%8D%97) |
+[搬运工指南](https://github.com/minzhuxianzheng/DocumentWiki/wiki/%E6%90%AC%E8%BF%90%E5%B7%A5%E6%8C%87%E5%8D%97) |
 [更多](https://github.com/sky8964/home/wiki/%E6%96%87%E6%A1%A3%E5%8C%BA)  
 
 
