@@ -10,7 +10,7 @@
 <img src='https://github.com/minzhuxianzheng/public_image/raw/master/site_ico/botanwang.ico.png' height=17 />博谈网-兲朝浮世绘(筹建)[]() |
 小民之心(待建)[]() |
 辛灏年(待建)[]() |
-曹长青(待建)[]() |
+[曹长青(在建)](https://github.com/minzhuxianzheng/section_ccq_wiki/wiki/曹常青) |
 花崗雜誌(待建)[]() |
 民主女神推特(待建)[]()
 
